@@ -116,7 +116,7 @@ port: 使用方法: AsamF u p -q 8080
 
 ***
 
-## 0x08 sd
+## 0x09 sd
 
 sd是子域名收集。
 
@@ -126,7 +126,7 @@ sd是子域名收集。
 
 ***
 
-## 0x08 myip
+## 0x10 myip
 
 myip查询你的互联网ip: 使用方法: AsamF myip
 
